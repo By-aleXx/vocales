@@ -1,0 +1,55 @@
+{
+    "model_name": "Support_Vector_Machine",
+    "timestamp": "2026-01-02 13:07:58",
+    "metrics": {
+        "accuracy": 0.7628635346756152,
+        "precision_weighted": 0.7651806227510499,
+        "recall_weighted": 0.7628635346756152,
+        "f1_weighted": 0.7567672526562075,
+        "per_class": {
+            "A": {
+                "precision": 0.738255033557047,
+                "recall": 0.9482758620689655,
+                "f1_score": 0.8301886792452831,
+                "support": 116
+            },
+            "E": {
+                "precision": 0.7368421052631579,
+                "recall": 0.6292134831460674,
+                "f1_score": 0.6787878787878788,
+                "support": 89
+            },
+            "I": {
+                "precision": 0.7922077922077922,
+                "recall": 0.7625,
+                "f1_score": 0.7770700636942676,
+                "support": 80
+            },
+            "O": {
+                "precision": 0.7894736842105263,
+                "recall": 0.5769230769230769,
+                "f1_score": 0.6666666666666666,
+                "support": 78
+            },
+            "U": {
+                "precision": 0.7840909090909091,
+                "recall": 0.8214285714285714,
+                "f1_score": 0.8023255813953488,
+                "support": 84
+            }
+        }
+    },
+    "additional_info": {
+        "hyperparameters": {
+            "kernel": "rbf",
+            "C": 1.0,
+            "gamma": "scale"
+        },
+        "scaler": "StandardScaler",
+        "feature_dimension": 4096,
+        "validation_accuracy": 0.7427293064876958,
+        "test_accuracy": 0.7628635346756152,
+        "cross_validation_mean": 0.7440785524397564,
+        "cross_validation_std": 0.017392657655759515
+    }
+}
